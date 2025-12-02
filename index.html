@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Réservation Hôtel Tour Khalef</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    /* Pour centrer le chat et faire joli sur mobile */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    h1 { color: #333; text-align: center; }
+    p { text-align: center; color: #666; }
+  </style>
+</head>
+<body>
+
+  <div>
+    <h1>Hôtel Tour Khalef</h1>
+    <p>Cliquez sur la bulle en bas à droite pour discuter avec notre assistant !</p>
+  </div>
+
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+  <df-messenger
+    intent="WELCOME"
+    chat-title="Assistant Réservation"
+    agent-id="3c0d1e60-7b00-4c03-a513-1aa31938c662"
+    language-code="fr"
+  ></df-messenger>
+  </body>
+</html>
